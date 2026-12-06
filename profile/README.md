@@ -4,7 +4,7 @@
 
 # MPK SMK Negeri 13 Bandung
 
-**Majelis Perwakilan Kelas** — *Nawadasha Bhakti Amita Paramartha*
+**Majelis Perwakilan Kelas** — *Vimshati Bhakti Abinawa Paramartha*
 
 [Website Sekolah](https://smkn13bandung.sch.id) · [Profil GitHub](https://github.com/MPK-SMK-Negeri-13-Bandung)
 
@@ -101,5 +101,5 @@ Hakim Agung mengadili anggota OSIS dan MPK yang bermasalah melalui persidangan, 
 - **Organisasi** — [github.com/MPK-SMK-Negeri-13-Bandung](https://github.com/MPK-SMK-Negeri-13-Bandung)
 
 <div align="center">
-<sub>MPK SMK Negeri 13 Bandung · Nawadasha Bhakti Amita Paramartha · Periode 2025–2026</sub>
+<sub>MPK SMK Negeri 13 Bandung · Vimshati Bhakti Abinawa Paramartha · Periode 2025–2026</sub>
 </div>
